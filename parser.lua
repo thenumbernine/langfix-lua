@@ -7,8 +7,6 @@ local LuaFixedParser = LuaParser:subclass()
 
 LuaFixedParser.ast = require 'langfix.ast'
 
--- parse *all* bitwise operators, and for LuaJIT make sure to replace them with bit.xxx function calls.
-
 function LuaFixedParser.parse(...)
 	return LuaFixedParser(...).tree
 end
